@@ -1,0 +1,58 @@
+<div class="container mt-5 ">
+    <div class="row">
+      <div class="col-md-6 offset-md-3 ">
+        <div class="card mt-5  ">
+          <div class="card-body bg-secondary border border-danger ">
+           <h1 class="dispaly-6 fw-bold text-center my-4">
+          Update User
+            </h1>
+            <div class="row">
+              <div class="col-md-10 offset-md-1">
+               <form action="/admin/admin-edit" method="post">
+      <input type="hidden" name="_id" value="{{users._id}}">
+       
+  <div class="form-floating mb-4 mt-4">
+   
+    <input name="name" class="form-control" placeholder="enter a name" required value="{{users.name}}">
+<label>Name</label>
+    
+  </div>
+  <div class="form-floating mb-4">
+   
+    <input name="email" class="form-control" placeholder="enter your email" required value="{{users.email}}">
+     <label>Email</label>
+  </div>
+  <div class="row mb-3">
+    <div class="col">
+      <div class="form-floating mb-4">
+          
+        <input  name="number" class="form-control" placeholder="enter phone number" required 
+          value="{{users.phone}}">
+      <label>Phone No:</label>
+      </div>
+    </div>
+   
+  </div>
+   
+      
+      
+     
+    </div>
+    
+    
+  </div>
+  <div class=" text-center mt-4 mb-3">
+       
+        <button type="submit" class="btn btn-success">
+          Submit  
+        </button>
+      </div>
+       </form>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>

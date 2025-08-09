@@ -1,0 +1,50 @@
+<div class="container mt-5">
+    <div class="row mt-4">
+<section><table id="adminTable" class="table mt-5">
+    <thead>
+        <tr>
+        
+            <th >Name</th>
+            <th>Email</th>
+            <th>phone</th>
+            <th>Options</th>
+
+        </tr>
+    </thead>
+    <tbody>
+       {{#each users}}
+        <tr>
+           
+            <td>{{this.name}}</td>
+            <td>{{this.email}}</td>
+            <td>{{this.phone}}</td>
+            <td><form action="/admin/delete/{{this._id}}" method="post">
+          <a href="/admin/admin-edit/{{this._id}}" class=" btn btn-primary">Edit</a>
+          <button onclick="return confirm('are you want to delete{{this.name}}')" type="submit" class=" btn btn-danger">
+            DEL
+          </button>
+        </form></td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+
+
+
+
+
+</section>
+<div class="mt-4">
+  <a class="btn btn-primary" href="/admin/admin-useradd">Create User</a>
+</div>
+<div class="col-md-4 mb-3 mt-5">
+      <a href="/admin/add-student" class="btn btn-outline-success btn-lg w-100">➕ Add Student</a>
+    </div>
+    </div>
+</div>
+
+    <script>
+  $( ()=> {
+    $('#adminTable').DataTable();
+  });
+</script>

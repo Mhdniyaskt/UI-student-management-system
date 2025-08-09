@@ -1,0 +1,30 @@
+ <link rel='stylesheet' href='/stylesheets/style.css' />
+
+<div class="row mt-5">
+  <div class="col-md-5  m-auto mt-4">
+    <div class="container form mt-5 pl-5">
+      <h2 class="text-center text-danger">ADMIN</h2>
+      <form class="mt-5"  action="/admin/login" method="post">
+      <h6 class="text-center">{{error}}</h6>
+        <div class=" form-floating mb-1 pt-5">
+        
+          <input type="name" class="form-control" id="nameId" name="name" placeholder="eneter your username" />
+            <label >Username</label>
+        </div>
+        <p></p>
+        <div class=" form-floating mb-1 pt-5">
+        
+          <input type="password" class="form-control" id="pass" name="password" placeholder="eneter your username" />
+            <label >password</label>
+        </div>
+        
+<div class="text-center btn-l mt-4">
+        <input class="float-right btn btn-primary mt-3 " type="submit" value="Login" />
+
+</div>
+        </form>
+
+    </div>
+  </div>
+</div>
+

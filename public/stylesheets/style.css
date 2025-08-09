@@ -1,0 +1,29 @@
+body {
+  background-color: #c02841;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+.btn {
+  font-size: 1rem;
+  padding: 12px 18px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+}
+
+.container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+.form{
+
+  width: 500px;
+  height: 500px;
+  margin: 0 auto;
+}
